@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" style="height: 100%;">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flappy Edvin</title>
+    <link
+      rel="icon"
+      href="img/icon.png"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Teko:700"
+      rel="stylesheet"
+    />
+    <style>
+      canvas {
+        border: 1px solid #000;
+        display: block;
+        margin: 0 auto;
+      }
+      body {
+        background-color: #272b30;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="bird" width="320" height="480"></canvas>
+    <div id="characterpicker">
+      <div style="text-align: center; margin-top: 0.5em;">
+        <button id="left"><<<</button>
+        <img src="img/c0.png" width="130em" id="preview">
+        <button id="right">>>></button>
+      </div>
+      <div style="text-align: center;">
+        <button id="select">Kiválaszt</button>
+        <p id="price" style="font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">Szűkséges pontszám: 0/0</p>
+      </div>
+    </div>
+    <script src="game.js"></script>
+  </body>
+</html>

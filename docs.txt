@@ -1,0 +1,4 @@
+Az új karakterek hozzáadása az alábbi lépéseket követve tehető meg:
+
+1. Egy új kép hozzáadása a ./img/ könyvtárba, amelynek neve követi az megfigyelhető mintát.
+2. A game.js fájlban a charcnt értékét növelni annyival, ahány új karakter lett hozzáadva, illetve a charprc tömbben ezeknek az "árát" megadni sorrendben.
